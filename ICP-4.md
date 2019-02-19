@@ -1,3 +1,6 @@
+The repository for this ICP can be found at [here](https://github.com/josiahconely/python-machine-learning/blob/master/ICP%204.py)
+
+
 For this ICP I was asked to:
 1 . Implementing Naïve Bayes method using scikit-learn library
 

@@ -1,3 +1,8 @@
+
+ICP code is located here: [https://github.com/josiahconely/python-machine-learning/blob/master/Python_Lesson6/Python_Lesson6/ICP6.py](https://github.com/josiahconely/python-machine-learning/blob/master/Python_Lesson6/Python_Lesson6/ICP6.py)
+
+
+
 for the first part I was required to remove outliers from the data: 
 
  for this, I removed any row where the data was more than 3 standard deviations away from the mean of the column:

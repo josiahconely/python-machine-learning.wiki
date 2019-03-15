@@ -1,3 +1,7 @@
+link to code 
+https://github.com/josiahconely/python-machine-learning/tree/master/IPC%208/DeepLearning_Lesson1
+
+
 # For part 1 of ICP 8
 
 I was required to change the number of layers on the hidden layer 
